@@ -220,7 +220,7 @@ const HOLIDAY_STAYS=Object.freeze([
  {start:'2027-07-02',end:'2027-07-09'},
  {start:'2028-06-30',end:'2028-07-07'},
  {start:'2029-06-29',end:'2029-07-06'},
- {start:'2030-06-28',end:'2030-07-07'}
+ {start:'2030-06-28',end:'2030-07-05'}
 ].map(Object.freeze));
 // A regular Friday-to-Friday stay must not overlap even part of a protected owner stay.
 const PERMANENT_BLOCKS=Object.freeze(HOLIDAY_STAYS.flatMap(r=>{const weeks=[];for(let k=r.start;k<r.end;k=add(k,7))weeks.push(k);return weeks}));
