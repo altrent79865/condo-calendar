@@ -356,7 +356,8 @@ header .brand .brand-refresh{display:flex;align-items:center;gap:inherit;min-wid
 
 /* Monthly calendar: slightly larger date numerals and lower reservation bars. */
 .calendar-swipe-content > .month .day > span{font-size:16px}
-.calendar-swipe-content > .month .bar{transform:translateY(2px)}
+.calendar-swipe-content > .month .bar{transform:translateY(2px);font-size:13px}
+@media(max-width:650px){.calendar-swipe-content > .month .bar{font-size:11px}}
 </style><script>
 (()=>{
  const root=document.documentElement;
@@ -414,6 +415,7 @@ try{const saved=localStorage.getItem('mccall-demo-session');if(saved!==null&&/^(
 let CAN_SWITCH_USERS=SIGNED_IN_USER===CORY_ID;
 const HOLIDAY_STAYS=Object.freeze([
  {start:'2027-07-02',end:'2027-07-09'},
+ {start:'2027-07-23',end:'2027-07-30'},
  {start:'2028-06-30',end:'2028-07-07'},
  {start:'2029-06-29',end:'2029-07-06'},
  {start:'2030-06-28',end:'2030-07-05'}
